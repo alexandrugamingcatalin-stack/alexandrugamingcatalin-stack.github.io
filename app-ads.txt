@@ -191,3 +191,4 @@ xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
 undertone.com, 4325, RESELLER
+vungle.com, 6b161706a7e37d67ef9bcc10, DIRECT, c107d686becd2d77
