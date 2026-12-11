@@ -61,30 +61,40 @@ associated with it. There are two ways to do it.</p>
 <a href="mailto:sasorigx123@gmail.com">sasorigx123@gmail.com</a> with the subject
 <strong>"Account deletion"</strong>, and include:</p>
 <ul>
-  <li>the email address your account is registered with (email accounts), or your Google Play Games player name (accounts created with Google Play Games);</li>
+  <li>the email address your account is registered with (email accounts), or your Google Play Games player name (accounts created with Google Play Games), or the words "Sign in with Apple" (accounts created with Apple on iPhone);</li>
   <li>your in-game username.</li>
 </ul>
 <p>For email accounts, the request must be sent from the email address registered to the
 account, so that we can confirm it is really yours. Accounts created with Google Play Games
-have no email address: send the request from any address, and we will reply to confirm the
+or Sign in with Apple have no email address: send the request from any address, and we will reply to confirm the
 details before deleting the account. Requests are processed within <strong>7 days</strong>.</p>
 
 <h2>What gets deleted</h2>
 <ul>
   <li>Your account and sign-in credentials (Firebase Authentication).</li>
-  <li>Your email address (email accounts), or the link between the game and your Google Play Games profile, including your player ID (Play Games accounts). Your Google Play Games profile itself is managed by Google and is not deleted.</li>
+  <li>Your email address (email accounts), or the link between the game and your Google Play Games profile, including your player ID (Play Games accounts). Your Google Play Games profile itself is managed by Google and is not deleted. For accounts created with Sign in with Apple, the link between the game and your Apple Account is removed.</li>
   <li>Your username, and the reservation that holds it — after deletion, the username becomes available to other players again.</li>
   <li>Your game progress: in-game currency, owned vehicles, upgrades, customization, daily reward progress and your Challenges results (Cloud Firestore).</li>
   <li>Your reserved licence plate numbers — after deletion, they become available to other players again.</li>
   <li>Your in-game driving licence record (licence number and the date you obtained it). Licence numbers are not reused.</li>
   <li>Your leaderboard entry, including your score.</li>
+  <li>Your public profile and friend code, your friendships and friend requests, and your online status.</li>
+  <li>The chat messages you have sent and your list of blocked players.</li>
+  <li>Your inbox and the gifts you have received.</li>
+  <li>Your push notification token.</li>
+  <li>Your clan membership and clan invitations. If you lead a clan, leadership passes to another member.</li>
 </ul>
 
 <h2>What may be kept, and for how long</h2>
 <p>Some records may be retained temporarily where we are required to do so by law, or to
 prevent fraud and abuse. Anything retained for those reasons is deleted once the reason no
 longer applies.</p>
-<p>Data held by third-party providers used by the game — Google AdMob, Google Play
+<ul>
+  <li>Reports about players are kept for as long as they are needed to review them and to prevent further abuse.</li>
+  <li>Gifts you have already sent remain with the friends who received them.</li>
+</ul>
+<p>Data held by third-party providers used by the game — Google AdMob and its mediation partners
+(Unity Ads, Liftoff Monetize, InMobi, Mintegral, Meta Audience Network), Google Play
 Services, Google Analytics for Firebase, Unity and Photon — is governed by their own retention policies. See the
 <a href="privacy.html">privacy policy</a> for the full list and links.</p>
 
@@ -92,7 +102,7 @@ Services, Google Analytics for Firebase, Unity and Photon — is governed by the
 <p>Write to <a href="mailto:sasorigx123@gmail.com">sasorigx123@gmail.com</a>.</p>
 
 <hr>
-<footer>SideWaysSaga: Drift Racing — SANGames. Last updated 24 November 2026.</footer>
+<footer>SideWaysSaga: Drift Racing — SANGames. Last updated 11 December 2026.</footer>
 
 </body>
 </html>
